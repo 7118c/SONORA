@@ -1,0 +1,21 @@
+{
+  "name": "sonora",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch server/index.js",
+    "start": "node server/index.js",
+    "build": "npm --prefix client run build",
+    "setup": "npm ci && npm --prefix client ci",
+    "seed": "node server/scripts/seed.js",
+    "generate:audio": "node server/scripts/generate-audio.mjs",
+    "test": "node --test",
+    "typecheck": "npm --prefix client run typecheck"
+  },
+  "dependencies": {
+    "better-sqlite3": "^12.11.1",
+    "express": "^5.3.0",
+    "multer": "^2.5.0"
+  }
+}
